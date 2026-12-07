@@ -1,19 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="188" viewBox="0 0 960 188" role="img">
-<title>Denis Matskov · Data Science &amp; AI</title>
-<rect width="960" height="188" rx="12" fill="#000000"/>
-<g fill="none" stroke="#34573f"><path d="M0 34h960"/></g>
-<g font-family="monospace" fill="#a4d5a6"><text x="24" y="23" font-size="13">denis@linux: ~/portfolio</text><text x="30" y="67" font-size="17">$ whoami</text>
-<text x="28" y="115" fill="#f0f6e9" font-size="42" font-weight="bold">Denis Matskov</text><text x="30" y="153" fill="#52ef76" font-size="21">Data Scientist / AI Trainer</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" role="img" aria-labelledby="title desc">
+<title id="title">Denis Matskov · Data Scientist and AI Trainer</title>
+<desc id="desc">Illustrative AI evaluation. A model invents a 60-day returns window. The reviewer checks policy rule R2 and corrects the answer to 30 days.</desc>
 <style>
-.stage{opacity:0;animation:step 12s infinite}
-.s1{animation-delay:0s}.s2{animation-delay:4s}.s3{animation-delay:8s}
-@keyframes step{0%,30%{opacity:1}33.3%,100%{opacity:0}}
-@media(prefers-reduced-motion:reduce){.stage{animation:none}.s3{opacity:1}}
+  text{font-family:monospace}
+  .phase{animation-duration:18s;animation-iteration-count:infinite;animation-fill-mode:both}
+  .question{animation-name:question}.draft{animation-name:draft}.source{animation-name:source}.result{animation-name:result}
+  .flag{animation:flag 18s infinite}.scan{animation:scan 18s infinite}
+  .progress{transform-origin:0 0;animation:progress 18s linear infinite}
+  .typed{transform-origin:515px 0;animation:type 18s steps(23,end) infinite}
+  @keyframes question{0%{opacity:0}3%,96%{opacity:1}100%{opacity:0}}
+  @keyframes draft{0%,14%{opacity:0}18%,96%{opacity:1}100%{opacity:0}}
+  @keyframes source{0%,32%{opacity:0}36%,96%{opacity:1}100%{opacity:0}}
+  @keyframes result{0%,62%{opacity:0}65%,96%{opacity:1}100%{opacity:0}}
+  @keyframes flag{0%,48%{opacity:0}52%,96%{opacity:1}100%{opacity:0}}
+  @keyframes scan{0%,35%{opacity:0;transform:translateY(0)}37%{opacity:1}48%{opacity:1;transform:translateY(27px)}50%,100%{opacity:0;transform:translateY(27px)}}
+  @keyframes progress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes type{0%,64%{transform:scaleX(0)}77%,100%{transform:scaleX(1)}}
+  @media(prefers-reduced-motion:reduce){.phase,.flag,.progress,.typed{animation:none}.scan{display:none}}
 </style>
-<rect x="545" y="52" width="384" height="112" rx="7" fill="#08100c" stroke="#36533e"/>
-<g font-family="monospace">
-<text x="563" y="76" fill="#6feb89" font-size="13">NLP / MODEL DECISION TRACE</text>
-<g class="stage s1"><text x="563" y="111" fill="#f1f5ef" font-size="16">01  "Courier left without calling"</text><text x="563" y="138" fill="#a7b7aa" font-size="14">Input · held-out support ticket</text></g>
-<g class="stage s2"><text x="563" y="111" fill="#f1f5ef" font-size="16">02  Candidate: delivery</text><text x="563" y="138" fill="#a7b7aa" font-size="14">TF-IDF + logistic regression · 0.479</text></g>
-<g class="stage s3"><text x="563" y="111" fill="#ffae45" font-size="16">03  Route to human review</text><text x="563" y="138" fill="#a7b7aa" font-size="14">Model score 0.479 &lt; threshold 0.500</text></g>
-</g></svg>
+<defs><clipPath id="typing"><rect class="typed" x="515" y="222" width="391" height="19"/></clipPath></defs>
+<rect width="960" height="270" rx="12" fill="#000"/>
+<path d="M0 34h960" stroke="#25362b"/>
+<text x="24" y="23" fill="#a4d5a6" font-size="13">denis@linux: ~/portfolio</text>
+<text x="28" y="91" fill="#a4d5a6" font-size="16">$ whoami</text>
+<text x="28" y="139" fill="#f0f6e9" font-size="41" font-weight="bold">Denis Matskov</text>
+<text x="30" y="172" fill="#52ef76" font-size="20">Data Scientist / AI Trainer</text>
+<text x="30" y="205" fill="#afbcb3" font-size="13">Source checks · Error labels · Answer rewrites</text>
+<rect x="492" y="48" width="444" height="202" rx="8" fill="#08100c" stroke="#36533e"/>
+<path d="M493 80h442" stroke="#25362b"/>
+<rect x="493" y="79" width="442" height="2" fill="#53f276" class="progress"/>
+<text x="510" y="69" fill="#6feb89" font-size="12" letter-spacing="1">AI TRAINER / ANSWER REVIEW</text>
+<text x="916" y="69" text-anchor="end" fill="#afbcb3" font-size="11">DEMO</text>
+<g class="phase question">
+  <text x="515" y="106" fill="#edf5ee" font-size="15">01  Return a sealed item after 45 days?</text>
+</g>
+<g class="phase draft">
+  <rect x="512" y="118" width="402" height="27" rx="4" fill="#111a14"/>
+  <rect class="flag" x="711" y="120" width="65" height="23" rx="3" fill="#56381f"/>
+  <text x="520" y="136" fill="#edf5ee" font-size="14">02  Model: Yes, within <tspan fill="#ffbd73">60 days</tspan></text>
+</g>
+<g class="phase source">
+  <rect x="512" y="151" width="402" height="30" rx="4" fill="#14231a" stroke="#355440"/>
+  <path class="scan" d="M515 152h396" stroke="#70f393" stroke-width="2"/>
+  <text x="520" y="171" fill="#bdeac7" font-size="14">03  Policy R2: Decline after 30 days</text>
+</g>
+<g class="flag">
+  <path d="M742 142v8" stroke="#ffbd73"/>
+  <text x="520" y="204" fill="#ffbd73" font-size="13">!  60 days contradicts rule R2</text>
+</g>
+<g class="phase result">
+  <text x="515" y="237" fill="#73f497" font-size="14" clip-path="url(#typing)">04  No. The return window is 30 days.</text>
+</g>
+</svg>

@@ -1,6 +1,6 @@
 # 👋 Denis Matskov · Data Scientist & AI Trainer
 
-[![Denis Matskov · Data Scientist / AI Trainer](https://raw.githubusercontent.com/Den8er/Den8er/main/docs/banner.svg?v=2)](https://den8er.github.io/Den8er/)
+[![Denis Matskov · Data Scientist / AI Trainer · AI answer review](https://raw.githubusercontent.com/Den8er/Den8er/main/docs/banner.svg?v=3)](https://den8er.github.io/Den8er/)
 
 ![Applied AI, data analytics, API quality, Linux monitoring, systems analysis and Yandex Practicum / AI, аналитика, API, Linux, системный анализ и Яндекс Практикум](https://raw.githubusercontent.com/Den8er/Den8er/main/docs/stack.gif?v=3)
 

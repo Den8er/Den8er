@@ -1,14 +1,25 @@
-# Denis Matskov · Data Scientist & AI Trainer
+# 👋 Denis Matskov · Data Scientist & AI Trainer
 
 [![Denis Matskov · Data Scientist / AI Trainer](https://raw.githubusercontent.com/Den8er/Den8er/main/docs/banner.svg)](https://den8er.github.io/Den8er/)
 
-My background is in industrial automation. I trained in Data Science and AI at Yandex Practicum and now use Python to study how models make decisions.
+![Python · scikit-learn · NLP | FastAPI · SQL · pytest | Linux · Docker · GitHub Actions](https://raw.githubusercontent.com/Den8er/Den8er/main/docs/stack.gif)
 
-По образованию я инженер по автоматизации. В Яндекс Практикуме прошёл переподготовку по Data Science и программу «AI-тренер». На Python исследую, как модели принимают решения.
+I build and evaluate bilingual text classifiers, automate data reconciliation and test Python APIs. My background spans industrial automation and professional training in Data Science and AI at Yandex Practicum.
+
+Строю и оцениваю модели для текстов на русском и английском, автоматизирую сверку данных и тестирую API на Python. По образованию я инженер по автоматизации. В Яндекс Практикуме прошёл переподготовку по Data Science и программу «AI-тренер».
 
 **[Portfolio in English](https://den8er.github.io/Den8er/?lang=en) · [Портфолио на русском](https://den8er.github.io/Den8er/?lang=ru)**
 
-## Education · Образование
+## 🛠 Skills & tools · Навыки и инструменты
+
+| Skills / Навыки | Tools / Инструменты | In practice / Применение |
+|---|---|---|
+| 🧠 **Machine learning** / Машинное обучение | Python · scikit-learn | I classify support tickets in two languages and tune the threshold for human review. / Классифицирую обращения на двух языках и подбираю порог передачи оператору. [↗](https://github.com/Den8er/support-triage) |
+| 📊 **Data analysis** / Анализ данных | Python · CSV · openpyxl | I reconcile bank exports against orders and build Excel reports for exceptions. / Сверяю банковские выгрузки с заказами и собираю расхождения в Excel. [↗](https://github.com/Den8er/payment-reconcile) |
+| 🧪 **API development & testing** / Разработка и тестирование API | FastAPI · pytest · SQL | I test concurrent requests and enforce unique booking slots in SQLite. / Проверяю конкурентные запросы и защищаю слоты от двойного бронирования в SQLite. [↗](https://github.com/Den8er/booking-api-tests) |
+| 🐧 **Service operations** / Эксплуатация сервисов | Linux · Docker Compose · GitHub Actions | I run services in containers, inspect logs and track HTTP outages and recovery. / Запускаю сервисы в контейнерах, читаю журналы и отслеживаю сбои и восстановление HTTP-сервисов. [↗](https://github.com/Den8er/service-watch) |
+
+## 🎓 Education · Образование
 
 **Engineering degree · Высшее образование**
 
@@ -24,9 +35,9 @@ Yandex Practicum · Data Science Specialist, a 400-hour professional retraining 
 
 **Technical coursework · Технические курсы**
 
-Python programming (2023). Linux terminal fundamentals, Git and GitHub fundamentals, and an introduction to Docker (2026).
+Python programming (2023). Linux command line, Git, GitHub and Docker (2026).
 
-«Программирование на Python» (2023). «Терминал Linux. Основы», «Основы Git и GitHub», «Знакомство с Docker» (2026).
+«Программирование на Python» (2023). Командная строка Linux, Git, GitHub и Docker (2026).
 
 **Project management · Управление проектами**
 
@@ -40,7 +51,7 @@ Yandex Cup 2025 · ML qualification in three tracks: LLM hallucination robustnes
 
 Yandex Cup 2025 · Участие в ML-квалификации по трём трекам — устойчивость LLM к галлюцинациям, ответы VLM на вопросы по иллюстрациям STEM-задач и генерация изображений с камер для автономного вождения. Участник хакатона ОСБР ПО от «Газпром информ» и VK Tech (2025). Отборочный этап «Робозон» Ozon Tech, трек интеллектуальной роботизированной сортировки товаров.
 
-## Featured work · Избранные проекты
+## 🚀 Featured work · Избранные проекты
 
 | Practice / Направление | Project source / Исходный код | Demo / Демо |
 |---|---|---|
@@ -50,7 +61,7 @@ Yandex Cup 2025 · Участие в ML-квалификации по трём �
 | Quality engineering / Автоматизация QA | [Booking quality lab · Проверка бронирования](https://github.com/Den8er/booking-api-tests) | [EN](https://den8er.github.io/booking-api-tests/?lang=en) · [RU](https://den8er.github.io/booking-api-tests/?lang=ru) |
 | Business & systems analysis / Бизнес- и системный анализ | [Return decisions · Решения по возвратам](https://github.com/Den8er/returns-workflow) | [EN](https://den8er.github.io/returns-workflow/?lang=en) · [RU](https://den8er.github.io/returns-workflow/?lang=ru) |
 
-## GitHub activity · Активность
+## 🐍 GitHub activity · Активность
 
 ![Animated snake on my public contribution calendar / Змейка на календаре активности](https://raw.githubusercontent.com/Den8er/Den8er/main/docs/contributions.svg)
 

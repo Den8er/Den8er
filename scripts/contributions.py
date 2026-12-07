@@ -1,4 +1,5 @@
 """Draw an annual GitHub calendar with a snake traversing its weekly grid."""
+from collections import deque
 from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
@@ -43,47 +44,63 @@ class Calendar(HTMLParser):
         return days
 
 
+def path_to(start, target, weeks, blocked=None):
+    """Return a shortest edge-adjacent path, excluding the starting cell."""
+    queue = deque([start])
+    previous = {start: None}
+    while queue:
+        cell = queue.popleft()
+        if cell == target:
+            path = []
+            while cell != start:
+                path.append(cell)
+                cell = previous[cell]
+            return list(reversed(path))
+        x, y = cell
+        for neighbor in ((x-1, y), (x+1, y), (x, y-1), (x, y+1)):
+            nx, ny = neighbor
+            if 0 <= nx < weeks and 0 <= ny < 7 and neighbor != blocked and neighbor not in previous:
+                previous[neighbor] = cell
+                queue.append(neighbor)
+    raise ValueError(f"No calendar path to {target}")
+
+
 def search_route(weeks, active):
-    """Explore the grid, then approach the nearest remaining active day."""
-    route = [(0, 0)]
+    """Close the loop on the last bite so the next round starts in place."""
+    # Leave this cell untouched until the end. The head finishes where it began.
+    origin = max(active, default=(weeks-1, 0))
+    route = [origin]
     seconds = [0.0]
     eaten = {}
-    remaining = set(active)
-    delay = 0.24
-    if route[0] in remaining:
-        remaining.remove(route[0])
-        eaten[route[0]] = 0.0
-        delay *= 0.65
+    remaining = set(active) - {origin}
+    step_time = 0.24
 
-    def move(target, vertical_first=False):
-        nonlocal delay
-        x, y = route[-1]
-        tx, ty = target
-        while (x, y) != target:
-            if y != ty and (vertical_first or x == tx):
-                y += 1 if ty > y else -1
-            else:
-                x += 1 if tx > x else -1
-            cell = (x, y)
+    def move(target, closing=False):
+        nonlocal step_time
+        blocked = None if closing else origin
+        for cell in path_to(route[-1], target, weeks, blocked):
             route.append(cell)
-            seconds.append(seconds[-1] + delay)
-            if cell in remaining:
-                remaining.remove(cell)
+            seconds.append(seconds[-1] + step_time)
+            if cell in remaining or (closing and cell in active and cell == origin):
+                remaining.discard(cell)
                 eaten[cell] = seconds[-1]
-                delay = max(0.075, delay * 0.65)
+                step_time = max(0.075, step_time * 0.65)
 
-    # Change direction during the opening search even on a sparse calendar.
-    for i, target in enumerate([(weeks//8, 4), (weeks//5, 1), (weeks//3, 5)]):
-        move(target, vertical_first=(i % 2 == 1))
+    # On a sparse calendar, the snake explores beyond the cluster of active dates.
+    if len(active) < 6:
+        far_side = 0 if origin[0] >= weeks//2 else weeks-1
+        for waypoint in ((origin[0], (origin[1]+3)%7), (far_side, 3), (far_side, 5)):
+            if waypoint != origin:
+                move(waypoint)
+    else:
+        move((origin[0], (origin[1]+1)%7))
+
     while remaining:
         x, y = route[-1]
-        target = min(remaining, key=lambda p: (abs(p[0]-x) + abs(p[1]-y), p))
-        if target[0] != x and target[1] != y and abs(target[0]-x) > 8:
-            move(((x+target[0])//2, y))
-            move(target, vertical_first=True)
-        else:
-            move(target, vertical_first=True)
-    move((weeks-1, 6), vertical_first=True)
+        target = min(remaining, key=lambda cell: (abs(cell[0]-x) + abs(cell[1]-y), cell))
+        move(target)
+
+    move(origin, closing=True)
     return route, seconds, eaten
 
 
@@ -98,7 +115,7 @@ def draw(days):
     top = 42
     active = {divmod((day-start).days+offset, 7) for day, _, count in days if count}
     route, seconds, eaten = search_route(weeks, active)
-    duration = seconds[-1] + 1.1
+    duration = seconds[-1] + 0.18
     colors = ["#1c2922", "#36674e", "#4c9266", "#75bb7e", "#a3dc98"]
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="169" viewBox="0 0 {width} 169" role="img">',
            f'<title>Den8er · {total} contributions / вкладов · {start} — {end}</title>',
@@ -117,7 +134,7 @@ def draw(days):
     values = ";".join(f"{x} {y}" for x, y in points + [points[-1]])
     keys = ";".join(f"{t:.6f}" for t in times+[1])
     for delay, radius, color in [(.24,4,"#5a9f69"),(.16,4.4,"#79bf85"),(.08,4.8,"#a1d796"),(0,5.5,"#ffce75")]:
-        out.append(f'<circle class="moving" r="{radius}" fill="{color}"><animateTransform attributeName="transform" type="translate" values="{values}" keyTimes="{keys}" dur="{duration:.4f}s" begin="{delay}s" repeatCount="indefinite"/></circle>')
+        out.append(f'<circle class="moving" r="{radius}" fill="{color}"><animateTransform attributeName="transform" type="translate" values="{values}" keyTimes="{keys}" dur="{duration:.4f}s" begin="{(-duration+delay if delay else 0):.6f}s" repeatCount="indefinite"/></circle>')
     out.append("</svg>")
     return "\n".join(out)
 

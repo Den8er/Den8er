@@ -63,6 +63,6 @@ Yandex Cup 2025 · Участие в ML-квалификации по трём �
 
 ## 🐍 GitHub activity · Активность
 
-![Animated snake on my public contribution calendar / Змейка на календаре активности](https://raw.githubusercontent.com/Den8er/Den8er/activity/docs/contributions.svg?v=3)
+![Animated snake on my public contribution calendar / Змейка на календаре активности](https://raw.githubusercontent.com/Den8er/Den8er/activity/docs/contributions.svg?v=4)
 
 **Project inquiries / Обсудить проект** — [Open a public inquiry / Открыть публичное обращение](https://github.com/Den8er/Den8er/issues/new). Please share a brief description without confidential details. / Кратко опишите задачу без конфиденциальных данных.

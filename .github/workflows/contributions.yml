@@ -12,6 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: python3 -m unittest scripts.test_contributions
       - run: python3 scripts/contributions.py
       - name: Publish changed image to activity branch
         run: |

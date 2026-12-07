@@ -21,39 +21,32 @@ I build and evaluate bilingual text classifiers, automate data reconciliation an
 
 ## 🎓 Education · Образование
 
-**Engineering degree · Высшее образование**
+### Higher education · Высшее образование
 
-2014 · Belgorod State Technological University named after V. G. Shukhov. Specialist degree in Automation of Technological Processes and Production (Industry). Qualification awarded: Engineer.
+- `2014` **Industrial process and production automation** / Автоматизация технологических процессов и производств<br>Belgorod State Technological University named after V. G. Shukhov · Specialist degree, Engineer / БГТУ им. В. Г. Шухова · специалитет, квалификация «инженер»
 
-2014 · БГТУ им. В. Г. Шухова. Специалитет по автоматизации технологических процессов и производств (промышленность). Квалификация — инженер.
+### Data Science & AI · Data Science и AI
 
-**Data Science & AI · Data Science и AI**
+- `2026` **AI Analytics Week**<br>Yandex School of Data Analysis (YSDA) / Школа анализа данных Яндекса (YSDA)
+- `2026` **AI Trainer** / AI-тренер<br>Yandex Practicum / Яндекс Практикум
+- `2022` **Data Science Specialist** / Специалист по Data Science<br>Yandex Practicum · 400-hour professional retraining / Яндекс Практикум · профессиональная переподготовка, 400 часов
 
-Yandex Practicum · Data Science Specialist, a 400-hour professional retraining program (2022). AI Trainer program (2026). Completed AI Analytics Week, Yandex School of Data Analysis (YSDA), 2026.
+### Additional courses · Дополнительные курсы
 
-Яндекс Практикум · «Специалист по Data Science», профессиональная переподготовка, 400 часов (2022). Программа «AI-тренер» (2026). Прошёл обучение на AI Analytics Week Школы анализа данных Яндекса (YSDA), 2026.
+- `2026` **Linux, Git, GitHub and Docker** / Linux, Git, GitHub и Docker
+- `2023` **Python programming** / Программирование на Python
+- `2023` **Project Management: From Theory to Practice** / Управление проектами. От теории к практике<br>RUDN University / РУДН
 
-**Technical coursework · Технические курсы**
+### Competitions & hackathons · Соревнования и хакатоны
 
-Python programming (2023). Linux command line, Git, GitHub and Docker (2026).
+> 🏆 **2026 · 1st place / 1-е место** · Gazprom Inform × VK Tech
+>
+> Machine learning challenge / Задача по машинному обучению
+> **Estimating the Probability of Personal Bankruptcy** / «Оценка вероятности банкротства физлица»
 
-«Программирование на Python» (2023). Командная строка Linux, Git, GitHub и Docker (2026).
-
-**Project management · Управление проектами**
-
-RUDN University · Project Management: From Theory to Practice (2023).
-
-РУДН · «Управление проектами. От теории к практике» (2023).
-
-**Competitions & hackathons · Соревнования и хакатоны**
-
-**1st place · Gazprom Inform × VK Tech machine learning hackathon, 2026.** Challenge: Estimating the Probability of Personal Bankruptcy.
-
-**1-е место · хакатон по машинному обучению от «Газпром информ» и VK Tech, 2026.** Тема: «Оценка вероятности банкротства физлица».
-
-Yandex Cup 2025 · ML qualification in three tracks: LLM hallucination robustness, STEM visual question answering with VLMs, and autonomous-driving camera image generation. Participant in the 2025 Gazprom Inform × VK Tech hackathon. Ozon Tech ROBОZON qualifying stage, intelligent robotic sorting of goods.
-
-Yandex Cup 2025 · Участие в ML-квалификации по трём трекам — устойчивость LLM к галлюцинациям, ответы VLM на вопросы по иллюстрациям STEM-задач и генерация изображений с камер для автономного вождения. Участник хакатона ОСБР ПО от «Газпром информ» и VK Tech (2025). Отборочный этап «Робозон» Ozon Tech, трек интеллектуальной роботизированной сортировки товаров.
+- `2025` **Yandex Cup · ML qualification** / Yandex Cup · ML-квалификация<br>Three tracks: LLM hallucination robustness, STEM visual question answering with VLMs, and autonomous-driving camera image generation.<br>Три трека: устойчивость LLM к галлюцинациям, ответы VLM на вопросы по иллюстрациям STEM-задач и генерация изображений с камер для автономного вождения.
+- `2025` **Gazprom Inform × VK Tech · Hackathon participant** / «Газпром информ» × VK Tech · участник хакатона ОСБР ПО
+- **Ozon Tech · Robozon qualifying stage** / Ozon Tech · отборочный этап «Робозон»<br>Intelligent robotic sorting of goods<br>Интеллектуальная роботизированная сортировка товаров
 
 ## 🚀 Featured work · Избранные проекты
 

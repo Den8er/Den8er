@@ -101,8 +101,7 @@ td,th{padding:10px 7px}
 }
 
 
-header{border-top:3px solid #43d76a}.mark{border:1px solid #65936b;border-radius:5px;letter-spacing:0;color:#bfeeae}.hero h1 em{font-style:normal;font-size:.79em;color:#53f276}.kicker,.tiny,.caption,.charthead,.education{font-family:var(--mono)}.kicker,.tiny{color:#74e98a}.scorecard,.art,.thumb{border:1px solid #37503c}.homehero .kicker{text-transform:none;letter-spacing:.03em}.source,.quiet,.demo{color:#9aefa8}.stat strong{font-family:var(--mono)}.training,.activity{padding:30px 0;border-top:1px solid var(--line)}.training h2{margin-top:10px}.training dl{margin:0}.training dl>div{display:grid;grid-template-columns:minmax(170px,.38fr) 1fr;gap:24px;padding:14px 0;border-top:1px solid var(--line)}.training dt{font:600 14px/1.6 var(--mono);color:#9aefa8}.training dd{margin:0;max-width:88ch;color:var(--sub)}.activity img{height:auto;width:100%;max-width:960px}.activity{margin-top:32px}.terminal{background:#040404;color:#b9e8b2;border:1px solid #36503c;border-left:3px solid #43d76a;border-radius:6px;padding:16px;overflow:auto;line-height:1.65}.langs [aria-pressed=true]{color:#edf8ed}.project,.panel,.action,.scorecard,.art{border-radius:7px}
-@media(max-width:700px){.training dl>div{grid-template-columns:1fr;gap:4px}.training dt{font-size:15px}}
+header{border-top:3px solid #43d76a}.mark{border:1px solid #65936b;border-radius:5px;letter-spacing:0;color:#bfeeae}.hero h1 em{font-style:normal;font-size:.79em;color:#53f276}.kicker,.tiny,.caption,.charthead,.education{font-family:var(--mono)}.kicker,.tiny{color:#74e98a}.scorecard,.art,.thumb{border:1px solid #37503c}.homehero .kicker{text-transform:none;letter-spacing:.03em}.source,.quiet,.demo{color:#9aefa8}.stat strong{font-family:var(--mono)}.training,.activity{padding:30px 0;border-top:1px solid var(--line)}.training h2{margin-top:10px}.activity img{height:auto;width:100%;max-width:960px}.activity{margin-top:32px}.terminal{background:#040404;color:#b9e8b2;border:1px solid #36503c;border-left:3px solid #43d76a;border-radius:6px;padding:16px;overflow:auto;line-height:1.65}.langs [aria-pressed=true]{color:#edf8ed}.project,.panel,.action,.scorecard,.art{border-radius:7px}
 
 .stackgif{display:block;width:100%;height:auto;margin:-4px 0 18px}
 .skills{border-top:1px solid var(--line);padding:30px 0}
@@ -141,3 +140,18 @@ header{border-top:3px solid #43d76a}.mark{border:1px solid #65936b;border-radius
   .review-draft mark{color:#ffcf96;background:#523319}
   .review-tools button{display:none}
 }
+
+.credential-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.credential-card{min-width:0;padding:18px;background:#0c0f0d;border:1px solid var(--line);border-radius:7px}
+.credential-card>h3,.credential-events>h3{margin:0 0 15px;line-height:1.2;font-size:17px}
+.credential{display:grid;grid-template-columns:auto minmax(0,1fr);gap:3px 10px;align-items:start}
+.credential+.credential{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+.credential>strong,.credential>h3,.credential>p{grid-column:2;margin:0;overflow-wrap:anywhere}
+.credential>p{font-size:13px;color:var(--sub)}
+.credential:not(:has(.credential-year))>*{grid-column:1/-1}
+.credential-year{border:1px solid #34463c;color:#9aefa8;background:#101913;border-radius:4px;padding:2px 5px;font:12px var(--mono)}
+.credential-events{margin-top:24px}
+.credential-winner{margin-bottom:12px;border-color:#775834;background:#191309}
+.credential-winner h3{font-size:18px;color:#ffca8b}
+.credential-winner .credential-year{border-color:#775834;color:#ffca8b;background:#251b0e}
+@media(max-width:800px){.credential-grid{grid-template-columns:1fr}}

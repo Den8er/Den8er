@@ -1,22 +1,29 @@
 name: Refresh contribution snake
 on:
   schedule:
-    - cron: '37 5 * * 1'
+    - cron: '37 5 * * *'
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: contribution-svg
 jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/contributions.py
-      - name: Save changed calendar
+      - name: Publish changed image to activity branch
         run: |
+          cp docs/contributions.svg "$RUNNER_TEMP/calendar.svg"
+          git fetch origin refs/heads/activity
+          git restore docs/contributions.svg
+          git switch --detach FETCH_HEAD
+          cp "$RUNNER_TEMP/calendar.svg" docs/contributions.svg
           git add docs/contributions.svg
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             git commit -m 'Refresh public contribution calendar'
-            git push
+            git push origin HEAD:refs/heads/activity
           fi

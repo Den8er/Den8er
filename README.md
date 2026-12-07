@@ -55,6 +55,7 @@ Yandex Cup 2025 · Участие в ML-квалификации по трём �
 
 | Practice / Направление | Project source / Исходный код | Demo / Демо |
 |---|---|---|
+| Industrial AI & instrumentation / АСУ ТП, КИПиА и AI | [Process Twin · Расследование тревог](https://github.com/Den8er/process-twin) | [EN](https://den8er.github.io/process-twin/?lang=en) · [RU](https://den8er.github.io/process-twin/?lang=ru) |
 | Applied machine learning / Прикладное машинное обучение | [Support routing · Маршрутизация заявок](https://github.com/Den8er/support-triage) | [EN](https://den8er.github.io/support-triage/?lang=en) · [RU](https://den8er.github.io/support-triage/?lang=ru) |
 | Finance operations / Финансовые операции | [Payment reconciliation · Сверка оплат](https://github.com/Den8er/payment-reconcile) | [EN](https://den8er.github.io/payment-reconcile/?lang=en) · [RU](https://den8er.github.io/payment-reconcile/?lang=ru) |
 | DevOps & reliability / DevOps и надёжность | [Service health · Состояние сервиса](https://github.com/Den8er/service-watch) | [EN](https://den8er.github.io/service-watch/?lang=en) · [RU](https://den8er.github.io/service-watch/?lang=ru) |

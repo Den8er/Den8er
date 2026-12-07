@@ -32,15 +32,15 @@
 </g>
 <g class="phase draft">
   <rect x="512" y="118" width="402" height="27" rx="4" fill="#111a14"/>
-  <rect class="flag" x="711" y="120" width="65" height="23" rx="3" fill="#56381f"/>
-  <text x="520" y="136" fill="#edf5ee" font-size="14">02  Model: Yes, within <tspan fill="#ffbd73">60 days</tspan></text>
+  <rect class="flag" x="697" y="120" width="68" height="23" rx="3" fill="#56381f"/>
+  <text x="520" y="136" fill="#edf5ee" font-size="14">02  Model: Yes, within <tspan x="701" fill="#ffbd73">60 days</tspan></text>
 </g>
 <g class="phase source">
   <rect x="512" y="151" width="402" height="30" rx="4" fill="#14231a" stroke="#355440"/>
   <text x="520" y="171" fill="#bdeac7" font-size="14">03  Policy R2: Decline after 30 days</text>
 </g>
 <g class="flag">
-  <path d="M742 142v8" stroke="#ffbd73"/>
+  <path d="M731 142v8" stroke="#ffbd73"/>
   <text x="520" y="204" fill="#ffbd73" font-size="13">!  60 days contradicts rule R2</text>
 </g>
 <g class="phase result">

@@ -1,8 +1,8 @@
 # 👋 Denis Matskov · Data Scientist & AI Trainer
 
-[![Denis Matskov · Data Scientist / AI Trainer · AI answer review](https://raw.githubusercontent.com/Den8er/Den8er/main/docs/banner.svg?v=4)](https://den8er.github.io/Den8er/)
+[![Denis Matskov · Data Scientist / AI Trainer · AI answer review](https://raw.githubusercontent.com/Den8er/Den8er/main/docs/banner.svg?v=5)](https://den8er.github.io/Den8er/)
 
-![AI Evaluation · NLP · scikit-learn | Python · SQL · Data Analysis | FastAPI · OpenAPI · pytest | Linux · Docker Compose · GitHub Actions](https://raw.githubusercontent.com/Den8er/Den8er/main/docs/stack.gif?v=4)
+![Python · scikit-learn · NLP | FastAPI · SQL · pytest | Linux · Docker · GitHub Actions](https://raw.githubusercontent.com/Den8er/Den8er/main/docs/stack.gif?v=5)
 
 I build and evaluate bilingual text classifiers, automate data reconciliation and test Python APIs. My background spans industrial automation and professional training in Data Science and AI at Yandex Practicum.
 

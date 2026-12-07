@@ -25,12 +25,12 @@ class SnakeRouteTests(TestCase):
                 if value == 0:
                     self.assertEqual(route[seconds.index(at)], cell)
 
-    def test_speed_increases_after_eating(self):
+    def test_moving_speed_stays_constant_after_eating(self):
         active = {(0, 3), (30, 1), (52, 2)}
-        route, seconds, visibility = search_route(53, active, seed=17)
-        first_bite = min(events[0][0] for events in visibility.values())
-        i = seconds.index(first_bite)
-        self.assertLess(seconds[i+1] - seconds[i], seconds[i] - seconds[i-1])
+        route, seconds, _ = search_route(53, active, seed=17)
+        for i, (before, after) in enumerate(zip(route, route[1:])):
+            if before != after:
+                self.assertAlmostEqual(seconds[i+1] - seconds[i], 0.14)
 
     def test_verified_dates_are_merged_without_double_counting(self):
         a, b = date(2026, 7, 6), date(2026, 7, 7)

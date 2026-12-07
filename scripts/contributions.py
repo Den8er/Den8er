@@ -93,18 +93,17 @@ def search_route(weeks, active, seed, rounds=4):
     origin = (0, 3)
     route = [origin]
     seconds = [0.0]
+    step_time = 0.14
     visibility = {cell: [] for cell in active}
 
     for _ in range(rounds):
         remaining = set(active)
-        step_time = 0.14
         for cell in wander(route[-1], weeks, rng):
             route.append(cell)
             seconds.append(seconds[-1] + step_time)
             if cell in remaining:
                 remaining.remove(cell)
                 visibility[cell].append((seconds[-1], 0))
-                step_time = max(0.05, step_time * 0.75)
             if active and not remaining:
                 route.append(cell)
                 seconds.append(seconds[-1] + 0.16)
@@ -114,7 +113,7 @@ def search_route(weeks, active, seed, rounds=4):
 
     for cell in path_home(route[-1], origin, weeks):
         route.append(cell)
-        seconds.append(seconds[-1] + 0.14)
+        seconds.append(seconds[-1] + step_time)
     return route, seconds, visibility
 
 

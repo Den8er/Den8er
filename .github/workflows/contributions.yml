@@ -16,12 +16,12 @@ jobs:
       - run: python3 scripts/contributions.py
       - name: Publish changed image to activity branch
         run: |
-          cp docs/contribution-snake.svg "$RUNNER_TEMP/calendar.svg"
+          cp docs/contribution-search.svg "$RUNNER_TEMP/calendar.svg"
           git fetch origin refs/heads/activity
-          git restore docs/contribution-snake.svg
+          git restore docs/contribution-search.svg
           git switch --detach FETCH_HEAD
-          cp "$RUNNER_TEMP/calendar.svg" docs/contribution-snake.svg
-          git add docs/contribution-snake.svg
+          cp "$RUNNER_TEMP/calendar.svg" docs/contribution-search.svg
+          git add docs/contribution-search.svg
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

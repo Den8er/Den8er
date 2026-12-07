@@ -5,6 +5,7 @@ from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
+from random import Random
 from urllib.request import Request, urlopen
 
 
@@ -45,70 +46,76 @@ class Calendar(HTMLParser):
         return days
 
 
-def path_to(start, target, weeks, blocked=None):
-    """Return a shortest edge-adjacent path, excluding the starting cell."""
+def neighbors(cell, weeks):
+    x, y = cell
+    return [(nx, ny) for nx, ny in ((x-1, y), (x+1, y), (x, y-1), (x, y+1))
+            if 0 <= nx < weeks and 0 <= ny < 7]
+
+
+def wander(start, weeks, rng):
+    """Walk and backtrack through random unvisited neighbors; cover the entire grid."""
+    visited = {start}
+    trail = [start]
+    while trail:
+        cell = trail[-1]
+        choices = [candidate for candidate in neighbors(cell, weeks) if candidate not in visited]
+        if choices:
+            next_cell = rng.choice(choices)
+            visited.add(next_cell)
+            trail.append(next_cell)
+            yield next_cell
+        else:
+            trail.pop()
+            if trail:
+                yield trail[-1]
+
+
+def path_home(start, home, weeks):
+    """Join the end of the multi-round animation to its starting point."""
     queue = deque([start])
     previous = {start: None}
     while queue:
         cell = queue.popleft()
-        if cell == target:
+        if cell == home:
             path = []
             while cell != start:
                 path.append(cell)
                 cell = previous[cell]
-            return list(reversed(path))
-        x, y = cell
-        for neighbor in ((x-1, y), (x+1, y), (x, y-1), (x, y+1)):
-            nx, ny = neighbor
-            if 0 <= nx < weeks and 0 <= ny < 7 and neighbor != blocked and neighbor not in previous:
+            return path[::-1]
+        for neighbor in neighbors(cell, weeks):
+            if neighbor not in previous:
                 previous[neighbor] = cell
                 queue.append(neighbor)
-    raise ValueError(f"No calendar path to {target}")
 
 
-def search_route(weeks, active):
-    """Close the loop on the last bite so the next round starts in place."""
-    # Leave this cell untouched until the end. The head finishes where it began.
-    origin = max(active, default=(weeks-1, 0))
+def search_route(weeks, active, seed, rounds=4):
+    rng = Random(seed)
+    origin = (0, 3)
     route = [origin]
     seconds = [0.0]
-    eaten = {}
-    remaining = set(active) - {origin}
-    step_time = 0.24
+    visibility = {cell: [] for cell in active}
 
-    def move(target, closing=False):
-        nonlocal step_time
-        blocked = None if closing else origin
-        for cell in path_to(route[-1], target, weeks, blocked):
+    for _ in range(rounds):
+        remaining = set(active)
+        step_time = 0.14
+        for cell in wander(route[-1], weeks, rng):
             route.append(cell)
             seconds.append(seconds[-1] + step_time)
-            if cell in remaining or (closing and cell in active and cell == origin):
-                remaining.discard(cell)
-                eaten[cell] = seconds[-1]
-                step_time = max(0.075, step_time * 0.65)
+            if cell in remaining:
+                remaining.remove(cell)
+                visibility[cell].append((seconds[-1], 0))
+                step_time = max(0.05, step_time * 0.75)
+            if active and not remaining:
+                route.append(cell)
+                seconds.append(seconds[-1] + 0.16)
+                for events in visibility.values():
+                    events.append((seconds[-1], 1))
+                break
 
-    # Always head back inside the field at the start of a round.
-    inward = -1 if origin[0] >= weeks//2 else 1
-    if weeks > 1:
-        move((origin[0]+inward, origin[1]))
-
-    # On a sparse calendar, the snake explores beyond the cluster of active dates.
-    if len(active) < 6:
-        far_side = 0 if origin[0] >= weeks//2 else weeks-1
-        mid = (3*far_side + origin[0])//4
-        for waypoint in ((route[-1][0], (origin[1]+3)%7), (mid, 3), (mid, 5)):
-            if waypoint != origin:
-                move(waypoint)
-    elif len(route) == 1:
-        move((origin[0], (origin[1]+1)%7))
-
-    while remaining:
-        x, y = route[-1]
-        target = min(remaining, key=lambda cell: (abs(cell[0]-x) + abs(cell[1]-y), cell))
-        move(target)
-
-    move(origin, closing=True)
-    return route, seconds, eaten
+    for cell in path_home(route[-1], origin, weeks):
+        route.append(cell)
+        seconds.append(seconds[-1] + 0.14)
+    return route, seconds, visibility
 
 
 def draw(days):
@@ -121,27 +128,31 @@ def draw(days):
     left = (width - spacing * weeks) // 2
     top = 42
     active = {divmod((day-start).days+offset, 7) for day, _, count in days if count}
-    route, seconds, eaten = search_route(weeks, active)
-    duration = seconds[-1] + 0.12
+    route, seconds, visibility = search_route(weeks, active, end.toordinal())
+    duration = seconds[-1]
     colors = ["#1c2922", "#36674e", "#4c9266", "#75bb7e", "#a3dc98"]
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="169" viewBox="0 0 {width} 169" role="img">',
            f'<title>Den8er · {total} contributions / вкладов · {start} — {end}</title>',
-           '<style>text{font:15px monospace;fill:#dfebdf}.moving{pointer-events:none}@media(prefers-reduced-motion:reduce){.moving{display:none}}</style>',
+           '<style>text{font:15px monospace;fill:#dfebdf}.moving{pointer-events:none}.still{display:none}@media(prefers-reduced-motion:reduce){.moving{display:none}.still{display:inline}}</style>',
            f'<rect width="{width}" height="169" rx="12" fill="#080e0a"/>',
            f'<text x="{left}" y="26">{start} — {end} · {total} contributions / вкладов</text>']
     for day, level, count in days:
         week, weekday = divmod((day - start).days + offset, 7)
         x, y = left + spacing*week, top + spacing*weekday
-        out.append(f'<rect x="{x}" y="{y}" width="13" height="13" rx="2" fill="{colors[level]}"><title>{day}: {count}</title></rect>')
+        box = f'x="{x}" y="{y}" width="13" height="13" rx="2"'
+        out.append(f'<rect {box} fill="{colors[0]}"><title>{day}: {count}</title></rect>')
         if count:
-            fraction = max(0.000001, eaten[week, weekday] / duration)
-            out.append(f'<rect class="moving" x="{x}" y="{y}" width="13" height="13" rx="2" fill="{colors[0]}" opacity="0"><animate attributeName="opacity" values="0;1;1" keyTimes="0;{fraction:.6f};1" calcMode="discrete" dur="{duration:.4f}s" repeatCount="indefinite"/></rect>')
+            events = visibility[week, weekday]
+            keys = ";".join(["0", *(f"{at/duration:.7f}" for at, _ in events if at < duration), "1"])
+            values = ";".join(["1", *(str(value) for at, value in events if at < duration), "1"])
+            out.append(f'<rect class="still" {box} fill="{colors[level]}"/>')
+            out.append(f'<rect class="moving food" {box} fill="{colors[level]}"><animate attributeName="opacity" values="{values}" keyTimes="{keys}" calcMode="discrete" dur="{duration:.5f}s" repeatCount="indefinite"/></rect>')
     points = [(left + 6.5 + spacing*w, top + 6.5 + spacing*d) for w, d in route]
     times = [at / duration for at in seconds]
-    values = ";".join(f"{x} {y}" for x, y in points + [points[-1]])
-    keys = ";".join(f"{t:.6f}" for t in times+[1])
+    values = ";".join(f"{x} {y}" for x, y in points)
+    keys = ";".join(f"{t:.7f}" for t in times)
     for delay, radius, color in [(.24,4,"#5a9f69"),(.16,4.4,"#79bf85"),(.08,4.8,"#a1d796"),(0,5.5,"#ffce75")]:
-        out.append(f'<circle class="moving" r="{radius}" fill="{color}"><animateTransform attributeName="transform" type="translate" values="{values}" keyTimes="{keys}" dur="{duration:.4f}s" begin="{(-duration+delay if delay else 0):.6f}s" repeatCount="indefinite"/></circle>')
+        out.append(f'<circle class="moving" r="{radius}" fill="{color}"><animateTransform attributeName="transform" type="translate" values="{values}" keyTimes="{keys}" dur="{duration:.5f}s" begin="{(-duration+delay if delay else 0):.6f}s" repeatCount="indefinite"/></circle>')
     out.append("</svg>")
     return "\n".join(out)
 
@@ -161,5 +172,5 @@ if __name__ == "__main__":
     base = Path(__file__).resolve().parents[1]
     verified = json.loads((base / "scripts/contribution-snapshot.json").read_text(encoding="utf-8"))
     days = merge_verified_days(calendar.days(), verified)
-    (base / "docs/contribution-snake.svg").write_text(draw(days), encoding="utf-8")
+    (base / "docs/contribution-search.svg").write_text(draw(days), encoding="utf-8")
     print(f"{len(days)} calendar days, {sum(n for _,_,n in days)} contributions")

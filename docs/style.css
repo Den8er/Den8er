@@ -100,12 +100,11 @@ td,th{padding:10px 7px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
 }
 
-.scorecard .axistitle{font-size:12px;color:#c6d0bd;margin:18px 0 0}.axistitle+.plot{margin-top:6px}
 
-header{border-top:3px solid #43d76a}.mark{border:1px solid #65936b;border-radius:5px;letter-spacing:0;color:#bfeeae}.hero h1 em{font-style:normal;font-size:.79em;color:#53f276}.kicker,.tiny,.caption,.charthead,.education{font-family:var(--mono)}.kicker,.tiny{color:#74e98a}.scorecard,.art,.thumb{border:1px solid #37503c}.homehero .kicker{text-transform:none;letter-spacing:.03em}.source,.quiet,.demo{color:#9aefa8}.stat strong{font-family:var(--mono)}.training,.activity{padding:30px 0;border-top:1px solid var(--line)}.training h2{margin-top:10px}.training dl{margin:0}.training dl>div{display:grid;grid-template-columns:minmax(170px,.38fr) 1fr;gap:24px;padding:14px 0;border-top:1px solid var(--line)}.training dt{font:600 14px/1.6 var(--mono);color:#9aefa8}.training dd{margin:0;max-width:88ch;color:var(--sub)}.activity img{height:auto;width:100%;max-width:850px}.activity{margin-top:32px}.terminal{background:#040404;color:#b9e8b2;border:1px solid #36503c;border-left:3px solid #43d76a;border-radius:6px;padding:16px;overflow:auto;line-height:1.65}.langs [aria-pressed=true]{color:#edf8ed}.project,.panel,.action,.scorecard,.art{border-radius:7px}
+header{border-top:3px solid #43d76a}.mark{border:1px solid #65936b;border-radius:5px;letter-spacing:0;color:#bfeeae}.hero h1 em{font-style:normal;font-size:.79em;color:#53f276}.kicker,.tiny,.caption,.charthead,.education{font-family:var(--mono)}.kicker,.tiny{color:#74e98a}.scorecard,.art,.thumb{border:1px solid #37503c}.homehero .kicker{text-transform:none;letter-spacing:.03em}.source,.quiet,.demo{color:#9aefa8}.stat strong{font-family:var(--mono)}.training,.activity{padding:30px 0;border-top:1px solid var(--line)}.training h2{margin-top:10px}.training dl{margin:0}.training dl>div{display:grid;grid-template-columns:minmax(170px,.38fr) 1fr;gap:24px;padding:14px 0;border-top:1px solid var(--line)}.training dt{font:600 14px/1.6 var(--mono);color:#9aefa8}.training dd{margin:0;max-width:88ch;color:var(--sub)}.activity img{height:auto;width:100%;max-width:960px}.activity{margin-top:32px}.terminal{background:#040404;color:#b9e8b2;border:1px solid #36503c;border-left:3px solid #43d76a;border-radius:6px;padding:16px;overflow:auto;line-height:1.65}.langs [aria-pressed=true]{color:#edf8ed}.project,.panel,.action,.scorecard,.art{border-radius:7px}
 @media(max-width:700px){.training dl>div{grid-template-columns:1fr;gap:4px}.training dt{font-size:15px}}
 
-.stackgif{display:block;width:min(100%,460px);height:auto;margin:-4px 0 18px}
+.stackgif{display:block;width:100%;height:auto;margin:-4px 0 18px}
 .skills{border-top:1px solid var(--line);padding:30px 0}
 .skills>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .skills article{background:#0c0c0c;border:1px solid var(--line);border-radius:7px;padding:20px}
@@ -113,3 +112,12 @@ header{border-top:3px solid #43d76a}.mark{border:1px solid #65936b;border-radius
 .skills code{color:#ffbf70}.skills p{color:var(--sub);margin:10px 0}.skills a{color:var(--blue)}
 @media(max-width:700px){.skills>div{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.stackgif{display:none}}
+
+.trace-steps{list-style:none;margin:24px 0;padding:0;display:grid;gap:8px}
+.trace-steps li{display:flex;gap:12px;align-items:center;padding:10px;border:1px solid #33423a;border-radius:5px;background:#0a100c;animation:trace-highlight 12s infinite}
+.trace-steps li:nth-child(2){animation-delay:4s}
+.trace-steps li:nth-child(3){animation-delay:8s;--pulse:#ffae45}
+.trace-num{font:600 14px var(--mono);color:var(--pulse,#53f276)}
+.trace-steps strong,.trace-steps small{display:block}.trace-steps small{color:#bfbfbf;font-size:13px}
+@keyframes trace-highlight{0%,30%{border-color:var(--pulse,#53f276);background:#16261a}34%,100%{border-color:#33423a;background:#0a100c}}
+@media(prefers-reduced-motion:reduce){.trace-steps li{animation:none}.trace-steps li:last-child{border-color:#ffae45}}

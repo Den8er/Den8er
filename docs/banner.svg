@@ -1,7 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="188" viewBox="0 0 960 188" role="img">
 <title>Denis Matskov · Data Science &amp; AI</title>
 <rect width="960" height="188" rx="12" fill="#000000"/>
-<g fill="none" stroke="#34573f"><path d="M0 34h960"/><path d="M628 156h297M628 125h297M628 94h297M628 63h297" opacity=".6"/></g>
+<g fill="none" stroke="#34573f"><path d="M0 34h960"/></g>
 <g font-family="monospace" fill="#a4d5a6"><text x="24" y="23" font-size="13">denis@linux: ~/portfolio</text><text x="30" y="67" font-size="17">$ whoami</text>
 <text x="28" y="115" fill="#f0f6e9" font-size="42" font-weight="bold">Denis Matskov</text><text x="30" y="153" fill="#52ef76" font-size="21">Data Scientist / AI Trainer</text></g>
-<g fill="#91be8f"><rect x="630" y="108.09" width="12" height="47.91" rx="2" fill="#ffae45"/><rect x="646" y="107.78" width="12" height="48.22" rx="2" fill="#ffae45"/><rect x="662" y="106.63" width="12" height="49.37" rx="2" fill="#ffae45"/><rect x="678" y="100.44" width="12" height="55.56" rx="2" fill="#53df70"/><rect x="694" y="98.85" width="12" height="57.15" rx="2" fill="#53df70"/><rect x="710" y="92.43" width="12" height="63.57" rx="2" fill="#53df70"/><rect x="726" y="91.30" width="12" height="64.70" rx="2" fill="#53df70"/><rect x="742" y="87.00" width="12" height="69.00" rx="2" fill="#53df70"/><rect x="758" y="85.48" width="12" height="70.52" rx="2" fill="#53df70"/><rect x="774" y="83.28" width="12" height="72.72" rx="2" fill="#53df70"/><rect x="790" y="80.92" width="12" height="75.08" rx="2" fill="#53df70"/><rect x="806" y="80.77" width="12" height="75.23" rx="2" fill="#53df70"/><rect x="822" y="78.26" width="12" height="77.74" rx="2" fill="#53df70"/><rect x="838" y="75.68" width="12" height="80.32" rx="2" fill="#53df70"/><rect x="854" y="75.48" width="12" height="80.52" rx="2" fill="#53df70"/><rect x="870" y="70.95" width="12" height="85.05" rx="2" fill="#53df70"/><rect x="886" y="70.26" width="12" height="85.74" rx="2" fill="#53df70"/><rect x="902" y="68.06" width="12" height="87.94" rx="2" fill="#53df70"/></g><path d="M628 106h297" stroke="#f2c487" stroke-dasharray="4 4"/></svg>
+<style>
+.stage{opacity:0;animation:step 12s infinite}
+.s1{animation-delay:0s}.s2{animation-delay:4s}.s3{animation-delay:8s}
+@keyframes step{0%,30%{opacity:1}33.3%,100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.stage{animation:none}.s3{opacity:1}}
+</style>
+<rect x="545" y="52" width="384" height="112" rx="7" fill="#08100c" stroke="#36533e"/>
+<g font-family="monospace">
+<text x="563" y="76" fill="#6feb89" font-size="13">NLP / MODEL DECISION TRACE</text>
+<g class="stage s1"><text x="563" y="111" fill="#f1f5ef" font-size="16">01  "Courier left without calling"</text><text x="563" y="138" fill="#a7b7aa" font-size="14">Input · held-out support ticket</text></g>
+<g class="stage s2"><text x="563" y="111" fill="#f1f5ef" font-size="16">02  Candidate: delivery</text><text x="563" y="138" fill="#a7b7aa" font-size="14">TF-IDF + logistic regression · 0.479</text></g>
+<g class="stage s3"><text x="563" y="111" fill="#ffae45" font-size="16">03  Route to human review</text><text x="563" y="138" fill="#a7b7aa" font-size="14">Model score 0.479 &lt; threshold 0.500</text></g>
+</g></svg>

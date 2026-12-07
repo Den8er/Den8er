@@ -2,6 +2,7 @@
 from collections import deque
 from datetime import date
 from html.parser import HTMLParser
+import json
 from pathlib import Path
 import re
 from urllib.request import Request, urlopen
@@ -86,13 +87,19 @@ def search_route(weeks, active):
                 eaten[cell] = seconds[-1]
                 step_time = max(0.075, step_time * 0.65)
 
+    # Always head back inside the field at the start of a round.
+    inward = -1 if origin[0] >= weeks//2 else 1
+    if weeks > 1:
+        move((origin[0]+inward, origin[1]))
+
     # On a sparse calendar, the snake explores beyond the cluster of active dates.
     if len(active) < 6:
         far_side = 0 if origin[0] >= weeks//2 else weeks-1
-        for waypoint in ((origin[0], (origin[1]+3)%7), (far_side, 3), (far_side, 5)):
+        mid = (3*far_side + origin[0])//4
+        for waypoint in ((route[-1][0], (origin[1]+3)%7), (mid, 3), (mid, 5)):
             if waypoint != origin:
                 move(waypoint)
-    else:
+    elif len(route) == 1:
         move((origin[0], (origin[1]+1)%7))
 
     while remaining:
@@ -115,7 +122,7 @@ def draw(days):
     top = 42
     active = {divmod((day-start).days+offset, 7) for day, _, count in days if count}
     route, seconds, eaten = search_route(weeks, active)
-    duration = seconds[-1] + 0.18
+    duration = seconds[-1] + 0.12
     colors = ["#1c2922", "#36674e", "#4c9266", "#75bb7e", "#a3dc98"]
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="169" viewBox="0 0 {width} 169" role="img">',
            f'<title>Den8er · {total} contributions / вкладов · {start} — {end}</title>',
@@ -139,11 +146,20 @@ def draw(days):
     return "\n".join(out)
 
 
+def merge_verified_days(days, verified):
+    """Keep verified owner-visible daily totals without double counting public data."""
+    return [(day, *verified[day.isoformat()]) if day.isoformat() in verified
+            and verified[day.isoformat()][1] > count else (day, level, count)
+            for day, level, count in days]
+
+
 if __name__ == "__main__":
     req = Request("https://github.com/users/Den8er/contributions", headers={"User-Agent":"Den8er-portfolio","Accept-Language":"en"})
     with urlopen(req,timeout=30) as response:
         calendar = Calendar()
         calendar.feed(response.read().decode())
-    days = calendar.days()
-    (Path(__file__).resolve().parents[1]/"docs/contributions.svg").write_text(draw(days),encoding="utf-8")
+    base = Path(__file__).resolve().parents[1]
+    verified = json.loads((base / "scripts/contribution-snapshot.json").read_text(encoding="utf-8"))
+    days = merge_verified_days(calendar.days(), verified)
+    (base / "docs/contribution-snake.svg").write_text(draw(days), encoding="utf-8")
     print(f"{len(days)} calendar days, {sum(n for _,_,n in days)} contributions")

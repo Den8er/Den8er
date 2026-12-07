@@ -29,9 +29,9 @@ I build and evaluate bilingual text classifiers, automate data reconciliation an
 
 **Data Science & AI · Data Science и AI**
 
-Yandex Practicum · Data Science Specialist, a 400-hour professional retraining program (2022). AI Trainer program (2026).
+Yandex Practicum · Data Science Specialist, a 400-hour professional retraining program (2022). AI Trainer program (2026). Completed AI Analytics Week, Yandex School of Data Analysis (YSDA), 2026.
 
-Яндекс Практикум · «Специалист по Data Science», профессиональная переподготовка, 400 часов (2022). Программа «AI-тренер» (2026).
+Яндекс Практикум · «Специалист по Data Science», профессиональная переподготовка, 400 часов (2022). Программа «AI-тренер» (2026). Прошёл обучение на AI Analytics Week Школы анализа данных Яндекса (YSDA), 2026.
 
 **Technical coursework · Технические курсы**
 
@@ -46,6 +46,10 @@ RUDN University · Project Management: From Theory to Practice (2023).
 РУДН · «Управление проектами. От теории к практике» (2023).
 
 **Competitions & hackathons · Соревнования и хакатоны**
+
+**1st place · Gazprom Inform × VK Tech machine learning hackathon, 2026.** Challenge: Estimating the Probability of Personal Bankruptcy.
+
+**1-е место · хакатон по машинному обучению от «Газпром информ» и VK Tech, 2026.** Тема: «Оценка вероятности банкротства физлица».
 
 Yandex Cup 2025 · ML qualification in three tracks: LLM hallucination robustness, STEM visual question answering with VLMs, and autonomous-driving camera image generation. Participant in the 2025 Gazprom Inform × VK Tech hackathon. Ozon Tech ROBОZON qualifying stage, intelligent robotic sorting of goods.
 

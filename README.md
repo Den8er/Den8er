@@ -52,6 +52,7 @@ I build and evaluate machine learning models for text and sensor data. In Suppor
 
 | Practice / Направление | Project source / Исходный код | Demo / Демо |
 |---|---|---|
+| Data quality & AI agents / Качество данных и AI-агенты | [Data Quality Agent](https://github.com/Den8er/data-quality-agent) | [EN](https://den8er.github.io/data-quality-agent/?lang=en) · [RU](https://den8er.github.io/data-quality-agent/?lang=ru) |
 | Industrial AI & instrumentation / АСУ ТП, КИПиА и AI | [Process Twin · Расследование тревог](https://github.com/Den8er/process-twin) | [EN](https://den8er.github.io/process-twin/?lang=en) · [RU](https://den8er.github.io/process-twin/?lang=ru) |
 | Applied machine learning / Прикладное машинное обучение | [Support routing · Маршрутизация заявок](https://github.com/Den8er/support-triage) | [EN](https://den8er.github.io/support-triage/?lang=en) · [RU](https://den8er.github.io/support-triage/?lang=ru) |
 | Finance operations / Финансовые операции | [Payment reconciliation · Сверка оплат](https://github.com/Den8er/payment-reconcile) | [EN](https://den8er.github.io/payment-reconcile/?lang=en) · [RU](https://den8er.github.io/payment-reconcile/?lang=ru) |

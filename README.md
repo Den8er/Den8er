@@ -4,9 +4,9 @@
 
 ![Python · scikit-learn · NLP · TF-IDF · AI Evaluation | FastAPI · SQL · pytest · OpenAPI · SQLite · REST API | Linux · Docker · GitHub Actions · Git · Monitoring](https://raw.githubusercontent.com/Den8er/Den8er/main/docs/stack.gif?v=6)
 
-My work combines applied machine learning and industrial automation. I led the development of a neural network system for industrial safety video analysis. At Gazprom Inform, I integrate dispatch software and oversee its server infrastructure. My ML work includes fault diagnosis from sensor readings and evaluating text classifiers. I welcome remote, part-time projects in Data Science and Python automation.
+I build and evaluate machine learning models for text and sensor data. In Support Triage, I compare a bilingual classifier with keyword rules and select a confidence threshold for human review. In Process Twin, I use simulated sensor readings to distinguish leaks from instrument faults and evaluate the model on held-out runs.
 
-Специализируюсь на прикладном машинном обучении и промышленной автоматизации. Руководил разработкой нейросетевой системы видеоанализа для промышленной безопасности. В «Газпром информ» внедряю систему диспетчерского управления и сопровождаю её серверную инфраструктуру. Среди моих ML-проектов — диагностика неисправностей по показаниям датчиков и оценка качества классификации текстов. Рассматриваю удалённые проекты с частичной занятостью в Data Science и автоматизации на Python.
+Разрабатываю и оцениваю модели машинного обучения для текстов и данных датчиков. В Support Triage сравниваю двуязычный классификатор с поиском по ключевым словам и подбираю порог передачи спорных обращений оператору. В Process Twin по показаниям симулятора различаю утечку и неисправность прибора, а качество диагностики проверяю на отдельных тестовых прогонах.
 
 **[Portfolio in English](https://den8er.github.io/Den8er/?lang=en) · [Портфолио на русском](https://den8er.github.io/Den8er/?lang=ru)**
 

@@ -4,9 +4,9 @@
 
 ![Python · scikit-learn · NLP · TF-IDF · AI Evaluation | FastAPI · SQL · pytest · OpenAPI · SQLite · REST API | Linux · Docker · GitHub Actions · Git · Monitoring](https://raw.githubusercontent.com/Den8er/Den8er/main/docs/stack.gif?v=6)
 
-I build and evaluate bilingual text classifiers, automate data reconciliation and test Python APIs. My background spans industrial automation and professional training in Data Science and AI at Yandex Practicum.
+I led the development of a Python computer vision system for industrial safety. Today I integrate dispatch systems, administer servers and test releases. My portfolio shows how I evaluate ML models, test APIs and monitor services. Available for remote part-time and project work.
 
-Строю и оцениваю модели для текстов на русском и английском, автоматизирую сверку данных и тестирую API на Python. По образованию я инженер по автоматизации. В Яндекс Практикуме прошёл переподготовку по Data Science и программу «AI-тренер».
+Руководил разработкой системы видеоанализа на Python для промышленной безопасности. Сейчас внедряю системы диспетчерского управления, администрирую серверы и тестирую релизы. В портфолио показываю, как оцениваю ML-модели, проверяю API и отслеживаю сбои сервисов. Открыт к удалённой частичной занятости и проектной работе.
 
 **[Portfolio in English](https://den8er.github.io/Den8er/?lang=en) · [Портфолио на русском](https://den8er.github.io/Den8er/?lang=ru)**
 

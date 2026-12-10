@@ -4,9 +4,9 @@
 
 ![Python · scikit-learn · NLP · TF-IDF · AI Evaluation | FastAPI · SQL · pytest · OpenAPI · SQLite · REST API | Linux · Docker · GitHub Actions · Git · Monitoring](https://raw.githubusercontent.com/Den8er/Den8er/main/docs/stack.gif?v=6)
 
-I led the development of a Python computer vision system for industrial safety. Today I integrate dispatch systems, administer servers and test releases. My portfolio shows how I evaluate ML models, test APIs and monitor services. Available for remote part-time and project work.
+My work combines applied machine learning and industrial automation. I led the development of a neural network system for industrial safety video analysis. At Gazprom Inform, I integrate dispatch software and oversee its server infrastructure. My ML work includes fault diagnosis from sensor readings and evaluating text classifiers. I welcome remote, part-time projects in Data Science and Python automation.
 
-Руководил разработкой системы видеоанализа на Python для промышленной безопасности. Сейчас внедряю системы диспетчерского управления, администрирую серверы и тестирую релизы. В портфолио показываю, как оцениваю ML-модели, проверяю API и отслеживаю сбои сервисов. Открыт к удалённой частичной занятости и проектной работе.
+Специализируюсь на прикладном машинном обучении и промышленной автоматизации. Руководил разработкой нейросетевой системы видеоанализа для промышленной безопасности. В «Газпром информ» внедряю систему диспетчерского управления и сопровождаю её серверную инфраструктуру. Среди моих ML-проектов — диагностика неисправностей по показаниям датчиков и оценка качества классификации текстов. Рассматриваю удалённые проекты с частичной занятостью в Data Science и автоматизации на Python.
 
 **[Portfolio in English](https://den8er.github.io/Den8er/?lang=en) · [Портфолио на русском](https://den8er.github.io/Den8er/?lang=ru)**
 

@@ -4,9 +4,13 @@
 
 ![Python · scikit-learn · NLP · TF-IDF · AI Evaluation | FastAPI · SQL · pytest · OpenAPI · SQLite · REST API | Linux · Docker · GitHub Actions · Git · Monitoring](https://raw.githubusercontent.com/Den8er/Den8er/main/docs/stack.gif?v=6)
 
-I am a Data Scientist and AI Trainer. I apply machine learning to data analysis and natural language processing, and I led the development of a computer vision system for industrial safety. I evaluate models on test data, analyse errors and determine when a prediction needs human review. I also build AI agents to automate business processes. For example, my data quality agent selects SQL checks, investigates discrepancies in reports and shows the records behind its findings.
+I’m a Data Scientist and AI Trainer. I build machine learning models and AI agents to help teams route customer requests, detect unusual changes in business metrics and decide which cases need human review.
 
-Я специалист по Data Science и AI-тренер. Применяю машинное обучение для анализа данных и обработки естественного языка, руководил разработкой системы компьютерного зрения для промышленной безопасности. Оцениваю качество моделей на тестовых данных, разбираю ошибки и определяю, когда результат стоит передать на проверку человеку. Разрабатываю AI-агентов для автоматизации бизнес-процессов. Например, мой агент может выбрать SQL-проверку, найти причину расхождения в отчёте и показать записи, на которых основан вывод.
+I evaluate AI assistants for factual accuracy and consistency with company policies. I also led the development of computer vision systems for automated video analysis and image recognition.
+
+Я специалист по Data Science и AI-тренер. Разрабатываю модели машинного обучения и AI-агентов, которые помогают распределять обращения клиентов между командами, выявлять аномалии в бизнес-показателях и определять, какие случаи требуют проверки специалистом.
+
+Оцениваю качество ответов AI-ассистентов, проверяю точность фактов и соответствие внутренним правилам компании. Руководил разработкой систем компьютерного зрения для автоматического анализа видео и распознавания объектов.
 
 **[Portfolio in English](https://den8er.github.io/Den8er/?lang=en) · [Портфолио на русском](https://den8er.github.io/Den8er/?lang=ru)**
 

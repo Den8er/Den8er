@@ -4,9 +4,9 @@
 
 ![Python · scikit-learn · NLP · TF-IDF · AI Evaluation | FastAPI · SQL · pytest · OpenAPI · SQLite · REST API | Linux · Docker · GitHub Actions · Git · Monitoring](https://raw.githubusercontent.com/Den8er/Den8er/main/docs/stack.gif?v=6)
 
-I specialise in applied AI as a Data Scientist and AI Trainer. I build text classification models, evaluate their errors and build AI agents to automate and improve business processes.
+I am a Data Scientist and AI Trainer. I apply machine learning to data analysis and natural language processing, and I led the development of a computer vision system for industrial safety. I evaluate models on test data, analyse errors and determine when a prediction needs human review. I also build AI agents to automate business processes. For example, my data quality agent selects SQL checks, investigates discrepancies in reports and shows the records behind its findings.
 
-Я специалист по Data Science и AI-тренер. Разрабатываю модели классификации текстов, анализирую ошибки прогнозов и создаю AI-агентов для автоматизации и оптимизации бизнес-процессов.
+Я специалист по Data Science и AI-тренер. Применяю машинное обучение для анализа данных и обработки естественного языка, руководил разработкой системы компьютерного зрения для промышленной безопасности. Оцениваю качество моделей на тестовых данных, разбираю ошибки и определяю, когда результат стоит передать на проверку человеку. Разрабатываю AI-агентов для автоматизации бизнес-процессов. Например, мой агент может выбрать SQL-проверку, найти причину расхождения в отчёте и показать записи, на которых основан вывод.
 
 **[Portfolio in English](https://den8er.github.io/Den8er/?lang=en) · [Портфолио на русском](https://den8er.github.io/Den8er/?lang=ru)**
 

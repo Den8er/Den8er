@@ -4,9 +4,9 @@
 
 ![Python · scikit-learn · NLP · TF-IDF · AI Evaluation | FastAPI · SQL · pytest · OpenAPI · SQLite · REST API | Linux · Docker · GitHub Actions · Git · Monitoring](https://raw.githubusercontent.com/Den8er/Den8er/main/docs/stack.gif?v=6)
 
-I build and evaluate machine learning models for text and sensor data. In Support Triage, I compare a bilingual classifier with keyword rules and select a confidence threshold for human review. In Process Twin, I use simulated sensor readings to distinguish leaks from instrument faults and evaluate the model on held-out runs.
+I specialise in applied AI as a Data Scientist and AI Trainer. I build text classification models, evaluate their errors and develop AI agents that use SQL to investigate changes in business metrics. My work focuses on making model decisions traceable to the data behind them.
 
-Разрабатываю и оцениваю модели машинного обучения для текстов и данных датчиков. В Support Triage сравниваю двуязычный классификатор с поиском по ключевым словам и подбираю порог передачи спорных обращений оператору. В Process Twin по показаниям симулятора различаю утечку и неисправность прибора, а качество диагностики проверяю на отдельных тестовых прогонах.
+Я специалист по Data Science и AI-тренер. Разрабатываю модели классификации текстов, анализирую ошибки прогнозов и создаю AI-агентов, которые используют SQL для расследования изменений бизнес-метрик. В своих проектах показываю, как оценить качество модели и проверить её выводы по исходным данным.
 
 **[Portfolio in English](https://den8er.github.io/Den8er/?lang=en) · [Портфолио на русском](https://den8er.github.io/Den8er/?lang=ru)**
 

@@ -155,3 +155,9 @@ header{border-top:3px solid #43d76a}.mark{border:1px solid #65936b;border-radius
 .credential-winner h3{font-size:18px;color:#ffca8b}
 .credential-winner .credential-year{border-color:#775834;color:#ffca8b;background:#251b0e}
 @media(max-width:800px){.credential-grid{grid-template-columns:1fr}}
+.rates { width:100%; font:14px var(--mono); }
+.rates div { display:flex; align-items:center; gap:12px; margin-top:18px; white-space:nowrap; color:white; }
+.rates meter { flex:1; width:0; min-width:0; height:16px; }
+.rates meter::-webkit-meter-optimum-value { background:#89dfa2; }
+.rates meter::-moz-meter-bar { background:#89dfa2; }
+#work { scroll-margin-top:24px; }

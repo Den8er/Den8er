@@ -14,6 +14,18 @@ I evaluate AI assistants for factual accuracy and consistency with company polic
 
 **[Portfolio in English](https://den8er.github.io/Den8er/?lang=en) · [Портфолио на русском](https://den8er.github.io/Den8er/?lang=ru)**
 
+## 🚀 Featured work · Избранные проекты
+
+| Practice / Направление | Project source / Исходный код | Demo / Демо |
+|---|---|---|
+| Data quality & AI agents / Качество данных и AI-агенты | [Data Quality Agent](https://github.com/Den8er/data-quality-agent) | [EN](https://den8er.github.io/data-quality-agent/?lang=en) · [RU](https://den8er.github.io/data-quality-agent/?lang=ru) |
+| Industrial AI & instrumentation / АСУ ТП, КИПиА и AI | [Process Twin · Расследование тревог](https://github.com/Den8er/process-twin) | [EN](https://den8er.github.io/process-twin/?lang=en) · [RU](https://den8er.github.io/process-twin/?lang=ru) |
+| Applied machine learning / Прикладное машинное обучение | [Support routing · Маршрутизация заявок](https://github.com/Den8er/support-triage) | [EN](https://den8er.github.io/support-triage/?lang=en) · [RU](https://den8er.github.io/support-triage/?lang=ru) |
+| Finance operations / Финансовые операции | [Payment reconciliation · Сверка оплат](https://github.com/Den8er/payment-reconcile) | [EN](https://den8er.github.io/payment-reconcile/?lang=en) · [RU](https://den8er.github.io/payment-reconcile/?lang=ru) |
+| DevOps & reliability / DevOps и надёжность | [Service health · Состояние сервиса](https://github.com/Den8er/service-watch) | [EN](https://den8er.github.io/service-watch/?lang=en) · [RU](https://den8er.github.io/service-watch/?lang=ru) |
+| Quality engineering / Автоматизация QA | [Booking quality lab · Проверка бронирования](https://github.com/Den8er/booking-api-tests) | [EN](https://den8er.github.io/booking-api-tests/?lang=en) · [RU](https://den8er.github.io/booking-api-tests/?lang=ru) |
+| Business & systems analysis / Бизнес- и системный анализ | [Return decisions · Решения по возвратам](https://github.com/Den8er/returns-workflow) | [EN](https://den8er.github.io/returns-workflow/?lang=en) · [RU](https://den8er.github.io/returns-workflow/?lang=ru) |
+
 ## 🛠 Skills & tools · Навыки и инструменты
 
 | Skills / Навыки | Tools / Инструменты | In practice / Применение |
@@ -51,18 +63,6 @@ I evaluate AI assistants for factual accuracy and consistency with company polic
 - `2025` **Yandex Cup · ML qualification** / Yandex Cup · ML-квалификация<br>Three tracks: LLM hallucination robustness, STEM visual question answering with VLMs, and autonomous-driving camera image generation.<br>Три трека: устойчивость LLM к галлюцинациям, ответы VLM на вопросы по иллюстрациям STEM-задач и генерация изображений с камер для автономного вождения.
 - `2025` **Gazprom Inform × VK Tech · Hackathon participant** / «Газпром информ» × VK Tech · участник хакатона ОСБР ПО
 - **Ozon Tech · Robozon qualifying stage** / Ozon Tech · отборочный этап «Робозон»<br>Intelligent robotic sorting of goods<br>Интеллектуальная роботизированная сортировка товаров
-
-## 🚀 Featured work · Избранные проекты
-
-| Practice / Направление | Project source / Исходный код | Demo / Демо |
-|---|---|---|
-| Data quality & AI agents / Качество данных и AI-агенты | [Data Quality Agent](https://github.com/Den8er/data-quality-agent) | [EN](https://den8er.github.io/data-quality-agent/?lang=en) · [RU](https://den8er.github.io/data-quality-agent/?lang=ru) |
-| Industrial AI & instrumentation / АСУ ТП, КИПиА и AI | [Process Twin · Расследование тревог](https://github.com/Den8er/process-twin) | [EN](https://den8er.github.io/process-twin/?lang=en) · [RU](https://den8er.github.io/process-twin/?lang=ru) |
-| Applied machine learning / Прикладное машинное обучение | [Support routing · Маршрутизация заявок](https://github.com/Den8er/support-triage) | [EN](https://den8er.github.io/support-triage/?lang=en) · [RU](https://den8er.github.io/support-triage/?lang=ru) |
-| Finance operations / Финансовые операции | [Payment reconciliation · Сверка оплат](https://github.com/Den8er/payment-reconcile) | [EN](https://den8er.github.io/payment-reconcile/?lang=en) · [RU](https://den8er.github.io/payment-reconcile/?lang=ru) |
-| DevOps & reliability / DevOps и надёжность | [Service health · Состояние сервиса](https://github.com/Den8er/service-watch) | [EN](https://den8er.github.io/service-watch/?lang=en) · [RU](https://den8er.github.io/service-watch/?lang=ru) |
-| Quality engineering / Автоматизация QA | [Booking quality lab · Проверка бронирования](https://github.com/Den8er/booking-api-tests) | [EN](https://den8er.github.io/booking-api-tests/?lang=en) · [RU](https://den8er.github.io/booking-api-tests/?lang=ru) |
-| Business & systems analysis / Бизнес- и системный анализ | [Return decisions · Решения по возвратам](https://github.com/Den8er/returns-workflow) | [EN](https://den8er.github.io/returns-workflow/?lang=en) · [RU](https://den8er.github.io/returns-workflow/?lang=ru) |
 
 ## 🐍 GitHub activity · Активность
 
